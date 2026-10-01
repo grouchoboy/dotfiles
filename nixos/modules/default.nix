@@ -3,6 +3,7 @@
 {
   imports = [
     ./development
+    ./desktop/niri.nix
     ./desktop/gnome.nix
     ./desktop/apps.nix
     ./services/audio.nix
