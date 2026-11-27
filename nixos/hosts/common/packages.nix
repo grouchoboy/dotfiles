@@ -12,6 +12,7 @@
 
     # Build tools & Dotfiles & Shell utils
     zsh
+    fish
     gcc
     gnumake
     tree-sitter
