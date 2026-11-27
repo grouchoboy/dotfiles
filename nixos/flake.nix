@@ -7,9 +7,14 @@
       url = "github:jacopone/antigravity-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    pi = {
+      url = "github:earendil-works/pi/stable";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs-darwin-x64.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, antigravity-nix, ... }@inputs:
+  outputs = { self, nixpkgs, antigravity-nix, pi, ... }@inputs:
     let
       inherit (nixpkgs) lib;
 

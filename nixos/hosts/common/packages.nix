@@ -27,6 +27,8 @@
     # Password management CLI
     bitwarden-cli
 
+    # AI coding agents
+    inputs.pi.packages.${pkgs.stdenv.hostPlatform.system}.pi
     inputs.antigravity-nix.packages.${pkgs.system}.google-antigravity-cli
   ];
 }
