@@ -1,8 +1,6 @@
 { pkgs, ... }:
 
 {
-  # Enable zsh
-  programs.zsh.enable = true;
   programs.fish.enable = true;
 
   # Define default user account
