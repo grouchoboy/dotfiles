@@ -35,6 +35,8 @@ in
       waybar      # Status bar
       swaylock    # Screen locker
       xwayland-satellite # Highly recommended for XWayland app support
+      nautilus
+      ashell
     ];
   };
 }

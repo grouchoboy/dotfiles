@@ -17,7 +17,8 @@
   modules = {
     development.enable = true;
     desktop = {
-      niri.enable = true;
+      niri.enable = false;
+      gnome.enable = true;
     };
     services = {
       audio.enable = true;
