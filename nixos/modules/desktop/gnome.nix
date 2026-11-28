@@ -22,5 +22,24 @@ in
       gnomeExtensions.blur-my-shell
       gnome-extension-manager
     ];
+
+    programs.dconf.profiles.user.databases = [
+      {
+        settings = {
+          "org/gnome/desktop/wm/keybindings" = {
+            switch-to-workspace-left = [ "<Control><Super>Left" ];
+            switch-to-workspace-right = [ "<Control><Super>Right" ];
+            move-to-workspace-left = [ "<Control><Alt><Super>Left" ];
+            move-to-workspace-right = [ "<Control><Alt><Super>Right" ];
+            close = [ "<Super>q" ];
+            show-desktop = [ "<Super>d" ];
+            switch-input-source = [ "<Super><Alt>space" ];
+          };
+          "org/gnome/shell/keybindings" = {
+            toggle-overview = [ "<Super>space" ];
+          };
+        };
+      }
+    ];
   };
 }

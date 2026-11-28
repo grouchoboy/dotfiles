@@ -1,4 +1,4 @@
-.PHONY: switch test boot update check help
+.PHONY: switch test boot update check gc help
 
 HOSTNAME ?= $(shell hostname)
 
@@ -9,6 +9,7 @@ help:
 	@echo "  make boot      - Apply configuration on next reboot"
 	@echo "  make update    - Update flake.lock inputs"
 	@echo "  make check     - Validate flake configuration"
+	@echo "  make gc        - Run Nix garbage collection"
 
 switch:
 	sudo nixos-rebuild switch --flake .#$(HOSTNAME)
@@ -24,3 +25,6 @@ update:
 
 check:
 	nix flake check
+
+gc:
+	sudo nix-collect-garbage
