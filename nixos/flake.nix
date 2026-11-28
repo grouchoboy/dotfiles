@@ -38,6 +38,10 @@
         example = mkHost {
           hostname = "example";
         };
+
+        guest = mkHost {
+          hostname = "guest";
+        };
       };
     };
 }
