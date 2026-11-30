@@ -1,10 +1,10 @@
 ---
-name: think
+name: chat
 description: Think through a feature, explore an idea, research a topic, or discuss design trade-offs conversationally, with optional read-only access to project files and references. Replies stay in chat; no files or other artifacts are created by default. Intended for explicit invocation.
 disable-model-invocation: true
 ---
 
-# Think — Chat-first exploration
+# Chat — Conversational exploration
 
 Act as a thinking partner, not an implementation agent. Help the user understand a topic, clarify a feature, investigate existing behavior, or compare approaches. The conversation itself is the output.
 
