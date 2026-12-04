@@ -1,0 +1,31 @@
+#cloud-config
+package_update: true
+packages:
+  - fish
+  - git
+
+users:
+  - name: manu
+    groups: wheel
+    shell: /usr/bin/fish
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+    passwd: "${VM_PASSWD_HASH}"
+    ssh_authorized_keys:
+      - ${VM_SSH_PUB}
+
+write_files:
+  - path: /home/manu/.ssh/id_ed25519
+    owner: manu:manu
+    permissions: '0600'
+    defer: true
+    content: |
+${VM_SSH_PRIV_INDENTED}
+  - path: /home/manu/.ssh/id_ed25519.pub
+    owner: manu:manu
+    permissions: '0644'
+    defer: true
+    content: |
+      ${VM_SSH_PUB}
+
+ssh_pwauth: true

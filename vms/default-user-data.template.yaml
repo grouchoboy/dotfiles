@@ -1,0 +1,26 @@
+#cloud-config
+users:
+  - name: ${VM_USER}
+    groups: ${VM_SUDO_GROUP}
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+    passwd: "${VM_PASSWD_HASH}"
+    ssh_authorized_keys:
+      - ${VM_SSH_PUB}
+
+write_files:
+  - path: /home/${VM_USER}/.ssh/id_ed25519
+    owner: ${VM_USER}:${VM_USER}
+    permissions: '0600'
+    defer: true
+    content: |
+${VM_SSH_PRIV_INDENTED}
+  - path: /home/${VM_USER}/.ssh/id_ed25519.pub
+    owner: ${VM_USER}:${VM_USER}
+    permissions: '0644'
+    defer: true
+    content: |
+      ${VM_SSH_PUB}
+
+ssh_pwauth: true
