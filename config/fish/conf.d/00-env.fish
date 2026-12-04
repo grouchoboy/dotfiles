@@ -23,7 +23,7 @@ else if test -f /etc/os-release
             set -gx DATADISK /run/media/manu/DataDisk
             set -gx ANDROID_SDK_ROOT $HOME/Android/Sdk
             set -gx ANDROID_HOME $HOME/Android/Sdk
-            test -d $ANDROID_SDK_ROOT/platform-tools; and fish_add_path -g -p $ANDROID_SDK_ROOT/platform-tools
+            test -d $ANDROID_SDK_ROOT/platform-tools; and fish_add_path -amP $ANDROID_SDK_ROOT/platform-tools
         case "Debian GNU/Linux"
             set -gx DATASSD /media/manu/DataSSD
             set -gx DATADISK /media/manu/DataDisk
