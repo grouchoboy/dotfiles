@@ -12,3 +12,6 @@ syncconfig:
 clonetpm:
 	bash scripts/clonetpm.sh
 
+bash:
+	@echo "symlink bashrc to ~/.bashrc"
+	ln -s $(DOTFILES)/bashrc $(HOME)/.bashrc
