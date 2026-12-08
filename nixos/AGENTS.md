@@ -1,7 +1,7 @@
 # NixOS configuration
 
 This is `nixos/` in the `dotfiles` Git repo. Run NixOS commands from this
-directory. The flake uses `nixos-unstable`, pinned by `flake.lock`.
+directory. The flake uses `nixos-26.11`, pinned by `flake.lock`.
 
 - `flake.nix` registers `vm` (the QEMU/KVM guest, running GNOME) and `example`
   (a template for new machines). Don't assume the machine running the agent is
