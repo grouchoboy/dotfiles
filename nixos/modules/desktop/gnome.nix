@@ -26,6 +26,9 @@ in
     programs.dconf.profiles.user.databases = [
       {
         settings = {
+          "org/gnome/desktop/interface" = {
+            text-scaling-factor = 1.15;
+          };
           "org/gnome/desktop/wm/keybindings" = {
             switch-to-workspace-left = [ "<Control><Super>Left" ];
             switch-to-workspace-right = [ "<Control><Super>Right" ];
