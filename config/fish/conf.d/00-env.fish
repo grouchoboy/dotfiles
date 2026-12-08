@@ -30,6 +30,10 @@ else if test -f /etc/os-release
     end
 end
 
+if test -S "$HOME/.bitwarden-ssh-agent.sock"
+  	set -gx SSH_AUTH_SOCK "$HOME/.bitwarden-ssh-agent.sock"
+end
+
 # mise runtime manager
 if command -q mise
     mise activate fish | source
