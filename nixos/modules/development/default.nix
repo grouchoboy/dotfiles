@@ -9,6 +9,8 @@ in
   };
 
   config = lib.mkIf cfg.enable {
+    # modules.development.plan9port.enable = lib.mkDefault true;
+
     environment.systemPackages = with pkgs; [
       go
       gopls
